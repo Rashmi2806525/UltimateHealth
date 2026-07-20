@@ -42,6 +42,8 @@ jobs:
           node-version: ${{ env.NODE_VERSION }}
           cache: "yarn"
           cache-dependency-path: frontend/yarn.lock
+          -name: Enable Corepack
+          run: corepack enable
 
       - name: Cache node_modules
         id: node-cache
